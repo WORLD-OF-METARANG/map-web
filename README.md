@@ -1,15 +1,18 @@
 <!-- METARANG-7LANG-HEADER-START -->
-<div dir="ltr" lang="en-US" itemscope itemtype="https://schema.org/SoftwareSourceCode">
+<!-- METARANG-DOC-REV: 2026-12-20T20:32:07Z | 2def17899d32 -->
+<div itemscope itemtype="https://schema.org/SoftwareSourceCode">
   <meta itemprop="name" content="WORLD-OF-METARANG / map-web" />
   <meta itemprop="codeRepository" content="https://github.com/WORLD-OF-METARANG/map-web" />
   <meta itemprop="programmingLanguage" content="Vite 8.3.5, MapLibre GL JS 6.16.0, Three.js 0.186.1 (FBXLoader), Nginx Alpine, Docker Compose" />
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="en-US" />
+</div>
 
 ![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
 **Official Languages (7/7):** [English](https://github.com/WORLD-OF-METARANG/map-web/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/map-web/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/map-web/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/map-web/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/map-web/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/map-web/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/map-web/blob/main/docs/i18n/README.ja.md)
-> **Governance Role (`3d-spatial-unity` · `REPO-017`):** Standalone **MapLibre GL JS `6.16.0`** and **Three.js `0.186.1`** National Map (`Meli MAP`) 3D GIS frontend for **World of MetaRang** (`map.metarang.com`, `21` tracked files, `481` source/config/workflow LOC, `18` indexed AST symbols). Bundles a local 93-layer Positron v8 vector style (`public/styleMap.json`), 16-layer OpenMapTiles TileJSON (`public/tile.json`, `z0..z14`), offline-bundled MapLibre Web Worker (`maplibre-gl-worker.mjs`), and a custom Three.js WebGL 3D layer placing Qazvin `.fbx` landmarks (`shahid.fbx`, `office.fbx`) at `zoom >= 16` via Mercator matrix transforms while routing all tile (`/tiles/{z}/{x}/{y}.mvt`) and glyph (`/fonts/{fontstack}/{range}`) requests to `WORLD-OF-METARANG/map-api` (`https://api-map.metarang.com`) with zero hardcoded external CDN links.
+
+> **Architectural Role (`3d-spatial-unity` · `REPO-017`):** Standalone MapLibre and Three.js frontend for Meli MAP. The map style, vector TileJSON, and FBX models are kept in this repository; map tiles and fonts are requested from the separately deployed backend API.
 <!-- METARANG-7LANG-HEADER-END -->
 
 # `WORLD-OF-METARANG / map-web` (National Map 3D GIS Frontend — MapLibre GL JS 6.16 + Three.js 0.186)
@@ -223,5 +226,3 @@ Every engineering, GIS dataset, or documentation change across the 40-repository
 - **Vault 3 (`repo-topology`):** `topology/agents-guides/map-web.GEMINI.md` (mirrored to root `GEMINI.md`)
 - **Vault 4 (`executive-specs`):** `architecture/dossiers/3d-spatial-unity/map-web-charter.md`
 - **Vault 5 (`metarang-media`):** `geo-dossiers/map-web.md` (`Schema.org/SoftwareSourceCode`)
-
-</div>
